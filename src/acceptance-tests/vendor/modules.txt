@@ -1,4 +1,4 @@
-# code.cloudfoundry.org/clock v1.97.0
+# code.cloudfoundry.org/clock v1.98.0
 ## explicit; go 1.26.0
 # code.cloudfoundry.org/tlsconfig v0.69.0
 ## explicit; go 1.26.0
@@ -20,7 +20,7 @@ github.com/cloudfoundry/bosh-cli/director/directorfakes
 github.com/cloudfoundry/bosh-cli/director/template
 github.com/cloudfoundry/bosh-cli/io
 github.com/cloudfoundry/bosh-cli/uaa
-# github.com/cloudfoundry/bosh-utils v0.0.676
+# github.com/cloudfoundry/bosh-utils v0.0.678
 ## explicit; go 1.26.11
 github.com/cloudfoundry/bosh-utils/crypto
 github.com/cloudfoundry/bosh-utils/errors
@@ -46,6 +46,8 @@ github.com/cppforlife/go-patch/patch
 ## explicit
 github.com/cppforlife/go-semi-semantic/version
 # github.com/fsnotify/fsnotify v1.10.1
+## explicit; go 1.23
+# github.com/gkampitakis/go-snaps v0.5.26
 ## explicit; go 1.23
 # github.com/go-logr/logr v1.4.4
 ## explicit; go 1.18
@@ -79,6 +81,8 @@ github.com/lib/pq/internal/proto
 github.com/lib/pq/oid
 github.com/lib/pq/pqerror
 github.com/lib/pq/scram
+# github.com/mfridman/tparse v0.20.0
+## explicit; go 1.26.7
 # github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d
 ## explicit
 github.com/nu7hatch/gouuid
@@ -123,8 +127,10 @@ github.com/onsi/gomega/matchers/support/goraph/edge
 github.com/onsi/gomega/matchers/support/goraph/node
 github.com/onsi/gomega/matchers/support/goraph/util
 github.com/onsi/gomega/types
-# go.step.sm/crypto v0.92.1
-## explicit; go 1.26.0
+# github.com/tidwall/gjson v1.20.7
+## explicit; go 1.23
+# github.com/tidwall/pretty v1.3.1
+## explicit; go 1.16
 # go.yaml.in/yaml/v3 v3.0.6
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
