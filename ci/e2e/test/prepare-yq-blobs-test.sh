@@ -5,7 +5,10 @@ set -uo pipefail
 
 REPO_ROOT=$(cd "$(dirname "$0")/../../.." && pwd)
 SCRIPT="${REPO_ROOT}/ci/e2e/prepare-yq-blobs.sh"
-YQ_VERSION=4.54.3
+# Same lookup as prepare-yq-blobs.sh, on the HEAD copy that the fixtures are exported from.
+YQ_VERSION=$(git -C "$REPO_ROOT" show HEAD:config/blobs.yml \
+  | grep -oE '^yq/postgres-yq-(amd64-|arm64-)?[0-9.]+' | head -1 | grep -oE '[0-9.]+$')
+if [ -z "$YQ_VERSION" ]; then echo "No yq blob found in config/blobs.yml" >&2; exit 1; fi
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
 

@@ -20,6 +20,9 @@ build_release() {
   git -C "$REPO_ROOT" archive HEAD | tar -x -C "$rel"
   (cd "$rel" && "${REPO_ROOT}/ci/e2e/prepare-yq-blobs.sh" && bosh create-release --force --tarball "$WORK/r.tgz") \
     > "$WORK/release.log" 2>&1 || { echo "release build failed:"; tail -20 "$WORK/release.log"; exit 1; }
+  # Same lookup as prepare-yq-blobs.sh.
+  YQ_VERSION=$(grep -oE '^yq/postgres-yq-(amd64-|arm64-)?[0-9.]+' "$rel/config/blobs.yml" | head -1 | grep -oE '[0-9.]+$')
+  if [ -z "$YQ_VERSION" ]; then echo "No yq blob found in config/blobs.yml" >&2; exit 1; fi
 }
 
 test_compile_without_libicu_fails() {
@@ -36,7 +39,7 @@ test_compile_and_smoke_18() {
   if ! PACKAGES_DIR="$pkgs" "$COMPILE" "$WORK/r.tgz" postgres-libicu postgres-18 postgres-yq-4 > "$WORK/compile.log" 2>&1; then
     fail "${FUNCNAME[0]}" "compile failed: $(tail -10 "$WORK/compile.log")"; return
   fi
-  "$pkgs/postgres-yq-4/bin/yq" --version | grep -q "4.54.3" || { fail "${FUNCNAME[0]}" "yq version wrong"; return; }
+  "$pkgs/postgres-yq-4/bin/yq" --version | grep -qF "$YQ_VERSION" || { fail "${FUNCNAME[0]}" "yq version wrong"; return; }
   if ! EXPECT_ARCH="$(uname -m)" PACKAGES_DIR="$pkgs" "$SMOKE" 18 > "$WORK/smoke.log" 2>&1; then
     fail "${FUNCNAME[0]}" "smoke failed: $(tail -10 "$WORK/smoke.log")"; return
   fi
