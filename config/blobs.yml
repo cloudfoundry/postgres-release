@@ -18,7 +18,7 @@ postgres/postgresql-18.7.tar.gz:
   size: 30399584
   object_id: 4c06b333-96ce-461e-5c25-1cfd667896e1
   sha: sha256:19c2dc7d8520e10532d082b43c36c4d2dcc6cd9e40506c6f598e7338f84bbde7
-yq/postgres-yq-4.54.3:
-  size: 15499424
-  object_id: 5fa3e3c3-1e14-4951-498d-63b631422cc8
-  sha: sha256:129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973
+yq/postgres-yq-4.55.1:
+  size: 15515808
+  object_id: 4d84eb32-0394-424d-559d-8f2f88ed9ca6
+  sha: sha256:6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9
