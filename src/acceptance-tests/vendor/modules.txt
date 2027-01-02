@@ -34,7 +34,7 @@ github.com/cloudfoundry/config-server/types
 # github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851
 ## explicit; go 1.21.0
 github.com/cloudfoundry/go-socks5
-# github.com/cloudfoundry/socks5-proxy v0.2.202
+# github.com/cloudfoundry/socks5-proxy v0.2.203
 ## explicit; go 1.26.12
 github.com/cloudfoundry/socks5-proxy
 # github.com/cppforlife/go-patch v0.2.0
@@ -59,7 +59,7 @@ github.com/google/go-cmp/cmp/internal/diff
 github.com/google/go-cmp/cmp/internal/flags
 github.com/google/go-cmp/cmp/internal/function
 github.com/google/go-cmp/cmp/internal/value
-# github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b
+# github.com/google/pprof v0.0.0-20261230204839-d7239a2d8d7f
 ## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/jpillora/backoff v1.1.0
@@ -84,8 +84,8 @@ github.com/nu7hatch/gouuid
 ## explicit; go 1.13
 # github.com/onsi/ginkgo v1.16.5
 ## explicit; go 1.16
-# github.com/onsi/ginkgo/v2 v2.40.3
-## explicit; go 1.26.7
+# github.com/onsi/ginkgo/v2 v2.41.2
+## explicit; go 1.26.0
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
 github.com/onsi/ginkgo/v2/formatter
@@ -112,8 +112,8 @@ github.com/onsi/ginkgo/v2/internal/reporters
 github.com/onsi/ginkgo/v2/internal/testingtproxy
 github.com/onsi/ginkgo/v2/reporters
 github.com/onsi/ginkgo/v2/types
-# github.com/onsi/gomega v1.47.2
-## explicit; go 1.26.7
+# github.com/onsi/gomega v1.47.8
+## explicit; go 1.26.0
 github.com/onsi/gomega
 github.com/onsi/gomega/format
 github.com/onsi/gomega/internal
